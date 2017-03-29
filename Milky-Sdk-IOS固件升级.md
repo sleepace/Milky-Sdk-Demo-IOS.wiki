@@ -13,7 +13,6 @@ Demo的示例
 
 ### 前置条件
 * 连接设备
-* 登录设备
 
 ### 接口
 MilkyBleHelper.h
