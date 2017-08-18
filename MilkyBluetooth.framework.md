@@ -10,7 +10,7 @@ MilkyBluetooth.framework 包含:
 * 操作Milky的工具（NewBleServiceInterface.h）
 
 
-![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/reston_sdk_ios_01.png)
+![My Unicorn](https://raw.githubusercontent.com/sleepace/Doc/master/images/milky_sdk_ios_02.png)
 
 ## MilkyHistoryDataModel.h
 SDK能提供的数据都在这个文件里，详细说明如下
