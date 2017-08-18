@@ -1,8 +1,6 @@
 * [介绍](#介绍)
-* [MilkyHistoryDataModel.h](#milkyhistorydataModelh)
-* [需要计算得出的数据](#需要计算得出的数据)
-  * [睡着时间](#睡着时间)
-  * [清醒时间](#清醒时间)
+* [MilkyHistoryDataModel.h](#milkyhistorydatamodelh)
+
 
 ## 介绍
 MilkyBluetooth.framework 包含:
