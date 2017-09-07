@@ -25,7 +25,7 @@ SDK能提供的数据都在这个文件里，详细说明如下
 | score  | int  |  睡眠分数 | |
 | startTime  |  long | 开始睡的Unix时间戳(timeIntervalSince1970)  | |
 | timezone  | int  |  时区([NSTimeZone systemTimeZone] secondsFromGMT]) | |
-| date  | String  |  开始睡觉的日期 | |
+| date  | String  |  开始睡觉的日期 <br> Sleepace定义：<br> 睡眠时间的小时（根据startTime）< 6AM，此段睡眠数据属于昨天<br>例如：<br>2017-07-03 01:00:00, date="2017-07-02" <br> 2017-07-03 05:00:00, date="2017-07-03" | |
 | duration  |  int |  睡眠总时长(分钟) | |
 | recordCount  |  int |  总记录数(分钟) | |
 | stopMode  |  int |  结束方式<br>0: 正常结束<br>1: 自动结束<br>2: 强制结束(如:关机)<br>3: 错误结束(如:供电不足、系统异常) | | light | int | 浅睡眠时长(分钟) |  |
